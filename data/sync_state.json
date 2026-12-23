@@ -5,46 +5,71 @@
   "hourIst": 18,
   "minuteIst": 0
  },
- "lastSyncedAt": "2026-12-10T03:52:16+00:00",
- "lastCheckedAt": "2026-12-16T21:20:53+00:00",
+ "lastSyncedAt": "2026-12-23T19:43:00+00:00",
+ "lastCheckedAt": "2026-12-23T19:15:01+00:00",
  "sources": {
   "uniprot": {
    "version": "2026_04",
-   "checkedAt": "2026-12-16T21:20:49+00:00",
-   "syncedAt": "2026-12-10T03:52:16+00:00"
+   "checkedAt": "2026-12-23T19:14:55+00:00",
+   "syncedAt": "2026-12-23T19:43:00+00:00"
   },
   "reactome": {
-   "version": "98",
-   "checkedAt": "2026-12-16T21:20:49+00:00",
-   "syncedAt": "2026-12-10T03:52:16+00:00"
+   "version": "99",
+   "checkedAt": "2026-12-23T19:14:55+00:00",
+   "syncedAt": "2026-12-23T19:43:00+00:00"
   },
   "open-targets": {
    "version": "26.09 (ChEMBL 37)",
-   "checkedAt": "2026-12-16T21:20:49+00:00",
-   "syncedAt": "2026-12-10T03:52:16+00:00"
+   "checkedAt": "2026-12-23T19:14:55+00:00",
+   "syncedAt": "2026-12-23T19:43:00+00:00"
   },
   "gene-ontology": {
-   "version": "2026-11-21",
-   "checkedAt": "2026-12-16T21:20:49+00:00",
-   "syncedAt": "2026-12-10T03:52:16+00:00"
+   "version": "2026-12-16",
+   "checkedAt": "2026-12-23T19:14:55+00:00",
+   "syncedAt": "2026-12-23T19:43:00+00:00"
   },
   "ncbi-gene": {
-   "version": "2026/12/16 09:45",
-   "checkedAt": "2026-12-16T21:20:49+00:00",
-   "syncedAt": "2026-12-10T03:52:16+00:00"
+   "version": "2026/12/22 09:40",
+   "checkedAt": "2026-12-23T19:14:55+00:00",
+   "syncedAt": "2026-12-23T19:43:00+00:00"
   },
   "pubchem": {
-   "version": "2026/12/14 22:00",
-   "checkedAt": "2026-12-16T21:20:49+00:00",
-   "syncedAt": "2026-12-10T03:52:16+00:00"
+   "version": "2026/12/22 03:09",
+   "checkedAt": "2026-12-23T19:14:55+00:00",
+   "syncedAt": "2026-12-23T19:43:00+00:00"
   },
   "pubmed": {
-   "version": "2026/12/16 09:27",
-   "checkedAt": "2026-12-16T21:20:49+00:00",
-   "syncedAt": "2026-12-10T03:52:16+00:00"
+   "version": "2026/12/23 06:33",
+   "checkedAt": "2026-12-23T19:14:55+00:00",
+   "syncedAt": "2026-12-23T19:43:00+00:00"
   }
  },
  "history": [
+  {
+   "startedAt": "2026-12-23T19:15:01+00:00",
+   "outcome": "synced",
+   "reason": "new release from reactome",
+   "result": {
+    "tables": {
+     "genes": 110,
+     "proteins": 110,
+     "pathways": 302,
+     "hormones": 17,
+     "biomarkers": 7,
+     "therapeutics": 13,
+     "publications": 230,
+     "go_annotations": 2317,
+     "protein_structure": 375,
+     "glossary_term": 43,
+     "glossary_section": 68,
+     "therapeutic_target": 12
+    },
+    "entities": 790,
+    "relationships": 981,
+    "unresolved": 5
+   },
+   "finishedAt": "2026-12-23T19:43:00+00:00"
+  },
   {
    "startedAt": "2026-12-16T21:20:53+00:00",
    "outcome": "checked",
